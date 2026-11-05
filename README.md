@@ -2,7 +2,7 @@
 
 # 📊 Portfolio
 
-## 👋 Sobre mí
+## Sobre mí
 
 Soy Pablo Quiñones Gil, profesional en Supply Chain y especializado en Data Analysis. Cuento con más de 2 años de experiencia en el sector retail, centrado en procesos de extracción, transformación y limpieza de datos (ETL), así como la creación de dashboards para el control de stock, KPIs logísticos y toma de decisiones.
 
