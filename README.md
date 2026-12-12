@@ -14,6 +14,18 @@ Este repositorio recoge mis proyectos de análisis de datos.
 
 ---
 
+## Supply Chain Project — Análisis de compras y ventas con SQL
+
+🔗 [Ver proyecto completo](https://github.com/pabloDev171/pabloDev171/tree/main/Supply%20Chain%20Project)
+
+Carga en MySQL de un dataset de Kaggle con 2.000 pedidos de compra y 20.000 líneas de venta, y construcción de un **modelo en estrella con vistas SQL** (dimensiones y hechos) listo para Power BI. Sobre ese modelo se analizan el cumplimiento de plazos de proveedores, el gasto, el precio de compra, la facturación, el margen y los envíos.
+
+**Stack:** MySQL (vistas, CTEs, funciones de ventana)
+
+**Principales conclusiones:** OTD de proveedores del 38,3 %, sin mejora en los proveedores preferentes · el OTD histórico del maestro de proveedores no se corresponde con el real · diferencias de precio de hasta ±31 % entre proveedores para el mismo producto · margen del 36,2 % con un 7,9 % de líneas en negativo · solo el 20,3 % de los envíos sale en fecha, sin mejora en los modos de envío rápidos.
+
+---
+
 ## Retail Project — Análisis de comportamiento de clientes (2020–2021)
 
 🔗 [Ver proyecto completo](https://github.com/pabloDev171/pabloDev171/tree/main/Retail%20Project)
