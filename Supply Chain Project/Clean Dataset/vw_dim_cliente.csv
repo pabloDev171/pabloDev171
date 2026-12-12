@@ -1,0 +1,501 @@
+id_cliente,cliente,industria,segmento,pais,ciudad
+CUST00001,"Avery Williams",Education,B2B,Germany,Copenhagen
+CUST00002,"Morgan Jones",Healthcare,B2C,Denmark,Tokyo
+CUST00003,"Sam Johnson",Telecom,B2C,Spain,"Sao Paulo"
+CUST00004,"Morgan Rodriguez",Finance,B2C,Germany,Mumbai
+CUST00005,"Skyler Wilson",IT,B2C,UK,London
+CUST00006,"Peyton Wilson",Finance,B2C,UK,London
+CUST00007,"Casey Hall",Manufacturing,B2B,Japan,London
+CUST00008,"Peyton Smith",Retail,B2C,Spain,"Sao Paulo"
+CUST00009,"Harley Lopez",IT,B2C,Japan,Toronto
+CUST00010,"Sam Young",Telecom,B2B,France,"Sao Paulo"
+CUST00011,"Casey Brown",Telecom,B2B,USA,Seoul
+CUST00012,"Corey Wilson",Manufacturing,B2B,Australia,Madrid
+CUST00013,"Corey Brown",Manufacturing,B2C,France,Berlin
+CUST00014,"Peyton Davis",IT,B2B,USA,"Sao Paulo"
+CUST00015,"Casey Anderson",Finance,B2C,Germany,"New York"
+CUST00016,"Alex Hall",Education,B2C,Japan,Paris
+CUST00017,"Kris Hall",Telecom,B2B,Germany,London
+CUST00018,"Morgan Garcia",Telecom,B2B,Germany,Seoul
+CUST00019,"Riley Johnson",Manufacturing,B2C,USA,Toronto
+CUST00020,"Morgan Garcia",Healthcare,B2B,Spain,Mumbai
+CUST00021,"Sam Wilson",Manufacturing,B2C,USA,"Sao Paulo"
+CUST00022,"Taylor Rodriguez",Education,B2B,Italy,Tokyo
+CUST00023,"Kris Smith",Finance,B2B,UK,London
+CUST00024,"Jamie Young",Finance,B2B,UK,Seoul
+CUST00025,"Jamie Williams",Healthcare,B2C,France,Sydney
+CUST00026,"Riley Lopez",Telecom,B2B,UK,Amsterdam
+CUST00027,"Harley Wilson",Manufacturing,B2C,USA,Madrid
+CUST00028,"Riley Miller",Finance,B2C,India,Berlin
+CUST00029,"Corey Anderson",Education,B2C,Japan,"New York"
+CUST00030,"Jordan Hall",IT,B2C,USA,Toronto
+CUST00031,"Dana Hall",Retail,B2B,USA,"New York"
+CUST00032,"Taylor Smith",Retail,B2C,Australia,Singapore
+CUST00033,"Skyler Johnson",Retail,B2C,Japan,"Sao Paulo"
+CUST00034,"Alex Jones",Telecom,B2B,Italy,Sydney
+CUST00035,"Morgan Smith",Manufacturing,B2C,UK,Seoul
+CUST00036,"Kris Smith",Healthcare,B2B,Japan,Toronto
+CUST00037,"Avery Davis",Finance,B2C,UK,Mumbai
+CUST00038,"Corey Jones",IT,B2B,France,Zurich
+CUST00039,"Sam Clark",Education,B2C,Japan,"Sao Paulo"
+CUST00040,"Corey Hall",IT,B2B,UK,Tokyo
+CUST00041,"Riley Davis",Education,B2C,Italy,"Sao Paulo"
+CUST00042,"Peyton Davis",Telecom,B2C,Denmark,Copenhagen
+CUST00043,"Taylor Anderson",Manufacturing,B2B,Germany,Zurich
+CUST00044,"Corey Rodriguez",Retail,B2B,Germany,Mumbai
+CUST00045,"Skyler Williams",Manufacturing,B2B,Italy,Paris
+CUST00046,"Casey Johnson",Telecom,B2B,Australia,Berlin
+CUST00047,"Casey Johnson",Healthcare,B2C,Denmark,London
+CUST00048,"Corey Young",Healthcare,B2C,France,Seoul
+CUST00049,"Morgan Hall",Telecom,B2B,Italy,Zurich
+CUST00050,"Jordan Rodriguez",Education,B2C,Germany,Sydney
+CUST00051,"Jamie Davis",Finance,B2B,Germany,Paris
+CUST00052,"Skyler Anderson",Finance,B2B,Germany,Mumbai
+CUST00053,"Avery Lopez",Education,B2C,Spain,"Sao Paulo"
+CUST00054,"Sam Anderson",Healthcare,B2C,Italy,Zurich
+CUST00055,"Sam Johnson",Healthcare,B2C,USA,Singapore
+CUST00056,"Casey Clark",Healthcare,B2C,France,Amsterdam
+CUST00057,"Riley Clark",Manufacturing,B2C,Germany,Copenhagen
+CUST00058,"Harley Brown",Healthcare,B2C,UK,Paris
+CUST00059,"Alex Brown",IT,B2C,Italy,"New York"
+CUST00060,"Taylor Young",Retail,B2B,Spain,Singapore
+CUST00061,"Riley Johnson",Healthcare,B2B,Italy,"Sao Paulo"
+CUST00062,"Dana Wilson",Education,B2B,France,"New York"
+CUST00063,"Skyler Smith",Retail,B2B,Spain,"Sao Paulo"
+CUST00064,"Casey Anderson",Manufacturing,B2B,France,Copenhagen
+CUST00065,"Peyton Anderson",Education,B2C,Italy,"New York"
+CUST00066,"Peyton Williams",Retail,B2B,USA,Copenhagen
+CUST00067,"Taylor Smith",Education,B2B,France,Toronto
+CUST00068,"Peyton Williams",Manufacturing,B2B,Spain,Copenhagen
+CUST00069,"Peyton Smith",IT,B2B,Spain,Singapore
+CUST00070,"Jordan Garcia",Manufacturing,B2B,France,Tokyo
+CUST00071,"Jamie Rodriguez",Manufacturing,B2B,India,Seoul
+CUST00072,"Corey Hall",Education,B2B,Italy,"New York"
+CUST00073,"Harley Clark",Telecom,B2C,India,London
+CUST00074,"Casey Williams",Finance,B2C,Australia,Tokyo
+CUST00075,"Jamie Williams",Healthcare,B2B,Italy,"Sao Paulo"
+CUST00076,"Peyton Hall",Healthcare,B2C,France,Toronto
+CUST00077,"Harley Jones",IT,B2C,Denmark,Zurich
+CUST00078,"Peyton Young",IT,B2C,France,Sydney
+CUST00079,"Taylor Hall",Healthcare,B2C,India,Madrid
+CUST00080,"Kris Smith",Finance,B2B,USA,Singapore
+CUST00081,"Jamie Hall",Healthcare,B2C,France,Berlin
+CUST00082,"Riley Jones",Telecom,B2C,France,Madrid
+CUST00083,"Corey Johnson",Finance,B2C,USA,Copenhagen
+CUST00084,"Casey Clark",IT,B2B,France,"New York"
+CUST00085,"Skyler Anderson",Retail,B2B,Germany,Tokyo
+CUST00086,"Taylor Garcia",Education,B2B,Denmark,Toronto
+CUST00087,"Dana Rodriguez",Telecom,B2B,UK,Amsterdam
+CUST00088,"Jamie Smith",Telecom,B2B,Denmark,Toronto
+CUST00089,"Dana Lopez",IT,B2B,France,Paris
+CUST00090,"Skyler Williams",IT,B2B,Germany,"Sao Paulo"
+CUST00091,"Jamie Williams",Manufacturing,B2C,Italy,Toronto
+CUST00092,"Casey Hall",Telecom,B2C,France,Amsterdam
+CUST00093,"Taylor Young",Manufacturing,B2C,India,Zurich
+CUST00094,"Skyler Anderson",Manufacturing,B2B,Germany,Tokyo
+CUST00095,"Peyton Johnson",Education,B2B,USA,Tokyo
+CUST00096,"Morgan Clark",Manufacturing,B2B,Germany,Paris
+CUST00097,"Corey Smith",Finance,B2B,USA,"Sao Paulo"
+CUST00098,"Alex Lopez",Healthcare,B2B,Australia,Singapore
+CUST00099,"Harley Smith",Retail,B2C,UK,London
+CUST00100,"Morgan Smith",IT,B2C,Japan,Seoul
+CUST00101,"Dana Miller",Finance,B2B,Germany,"Sao Paulo"
+CUST00102,"Riley Young",Retail,B2B,Spain,Seoul
+CUST00103,"Jordan Williams",Telecom,B2B,India,Berlin
+CUST00104,"Kris Lopez",Telecom,B2B,France,London
+CUST00105,"Alex Rodriguez",Telecom,B2C,India,Copenhagen
+CUST00106,"Avery Young",Finance,B2B,Denmark,Sydney
+CUST00107,"Peyton Clark",Finance,B2B,Japan,Copenhagen
+CUST00108,"Sam Davis",IT,B2B,Denmark,Paris
+CUST00109,"Morgan Miller",Healthcare,B2B,Australia,"Sao Paulo"
+CUST00110,"Morgan Davis",Manufacturing,B2C,Japan,Amsterdam
+CUST00111,"Kris Clark",Telecom,B2B,Japan,Mumbai
+CUST00112,"Jamie Jones",Education,B2B,Denmark,"New York"
+CUST00113,"Harley Johnson",Healthcare,B2C,USA,"Sao Paulo"
+CUST00114,"Skyler Miller",Education,B2C,Denmark,"New York"
+CUST00115,"Taylor Rodriguez",IT,B2C,India,Madrid
+CUST00116,"Sam Young",IT,B2B,USA,"New York"
+CUST00117,"Alex Williams",IT,B2B,India,Madrid
+CUST00118,"Morgan Hall",Retail,B2C,Australia,"New York"
+CUST00119,"Corey Smith",Education,B2C,France,London
+CUST00120,"Riley Johnson",Healthcare,B2C,Italy,Madrid
+CUST00121,"Kris Garcia",Healthcare,B2C,USA,Sydney
+CUST00122,"Harley Jones",Finance,B2C,Australia,Zurich
+CUST00123,"Avery Lopez",Finance,B2C,Spain,Copenhagen
+CUST00124,"Casey Miller",Telecom,B2B,Australia,"Sao Paulo"
+CUST00125,"Taylor Rodriguez",Finance,B2B,Denmark,Mumbai
+CUST00126,"Dana Smith",IT,B2B,Denmark,Mumbai
+CUST00127,"Jamie Brown",Healthcare,B2C,Italy,Madrid
+CUST00128,"Casey Wilson",Education,B2C,Australia,Copenhagen
+CUST00129,"Avery Jones",IT,B2C,UK,Toronto
+CUST00130,"Peyton Wilson",Retail,B2C,France,Singapore
+CUST00131,"Morgan Garcia",Finance,B2C,Denmark,Paris
+CUST00132,"Jamie Wilson",IT,B2C,Italy,Madrid
+CUST00133,"Dana Hall",IT,B2B,France,Paris
+CUST00134,"Avery Brown",Retail,B2B,Australia,Amsterdam
+CUST00135,"Peyton Young",Manufacturing,B2C,Australia,Mumbai
+CUST00136,"Corey Hall",Healthcare,B2B,Japan,Copenhagen
+CUST00137,"Avery Brown",Education,B2C,Italy,"New York"
+CUST00138,"Jordan Smith",Telecom,B2B,Denmark,London
+CUST00139,"Kris Davis",Manufacturing,B2C,UK,Amsterdam
+CUST00140,"Alex Brown",Finance,B2C,Australia,Mumbai
+CUST00141,"Corey Miller",IT,B2B,UK,London
+CUST00142,"Sam Lopez",Retail,B2B,Australia,Seoul
+CUST00143,"Peyton Young",Retail,B2C,Denmark,Seoul
+CUST00144,"Alex Miller",Healthcare,B2C,France,Madrid
+CUST00145,"Alex Hall",Manufacturing,B2B,Germany,London
+CUST00146,"Sam Davis",Telecom,B2B,France,Sydney
+CUST00147,"Harley Clark",Healthcare,B2C,Australia,Singapore
+CUST00148,"Peyton Jones",IT,B2B,India,Sydney
+CUST00149,"Taylor Brown",Healthcare,B2C,Germany,"Sao Paulo"
+CUST00150,"Corey Brown",Education,B2C,Germany,Tokyo
+CUST00151,"Riley Garcia",Retail,B2C,UK,Toronto
+CUST00152,"Alex Williams",Retail,B2C,Italy,London
+CUST00153,"Peyton Jones",Finance,B2B,UK,"New York"
+CUST00154,"Taylor Smith",Finance,B2B,UK,Toronto
+CUST00155,"Kris Brown",Telecom,B2B,India,London
+CUST00156,"Kris Lopez",IT,B2B,France,Madrid
+CUST00157,"Corey Davis",Education,B2B,France,Zurich
+CUST00158,"Peyton Young",Manufacturing,B2B,Spain,"Sao Paulo"
+CUST00159,"Jamie Garcia",Healthcare,B2B,Australia,Amsterdam
+CUST00160,"Peyton Johnson",Telecom,B2C,India,Sydney
+CUST00161,"Skyler Johnson",IT,B2B,Spain,Amsterdam
+CUST00162,"Corey Williams",Finance,B2B,Denmark,Berlin
+CUST00163,"Sam Lopez",Healthcare,B2C,Australia,Copenhagen
+CUST00164,"Riley Johnson",Finance,B2B,Australia,Zurich
+CUST00165,"Skyler Wilson",Healthcare,B2B,Japan,Madrid
+CUST00166,"Alex Davis",Manufacturing,B2C,Japan,"Sao Paulo"
+CUST00167,"Sam Williams",IT,B2B,USA,"Sao Paulo"
+CUST00168,"Morgan Jones",Healthcare,B2B,USA,Tokyo
+CUST00169,"Casey Lopez",Education,B2B,UK,Zurich
+CUST00170,"Jamie Young",Telecom,B2C,Denmark,Madrid
+CUST00171,"Avery Davis",Retail,B2B,Germany,Amsterdam
+CUST00172,"Peyton Lopez",Education,B2B,Germany,Amsterdam
+CUST00173,"Peyton Miller",Education,B2C,Japan,London
+CUST00174,"Jamie Garcia",Telecom,B2B,Japan,London
+CUST00175,"Casey Brown",Retail,B2C,Japan,Madrid
+CUST00176,"Taylor Brown",Education,B2C,India,Berlin
+CUST00177,"Jordan Hall",Healthcare,B2B,Italy,Toronto
+CUST00178,"Avery Wilson",Healthcare,B2C,USA,Berlin
+CUST00179,"Taylor Williams",Healthcare,B2C,India,Tokyo
+CUST00180,"Taylor Williams",Retail,B2B,France,London
+CUST00181,"Dana Garcia",Education,B2C,Germany,Madrid
+CUST00182,"Jamie Davis",Retail,B2C,Australia,Tokyo
+CUST00183,"Taylor Rodriguez",Healthcare,B2B,USA,"Sao Paulo"
+CUST00184,"Jamie Hall",Telecom,B2B,Spain,London
+CUST00185,"Morgan Garcia",Education,B2B,France,London
+CUST00186,"Casey Garcia",Education,B2C,USA,Madrid
+CUST00187,"Casey Lopez",Finance,B2B,India,Seoul
+CUST00188,"Taylor Johnson",Finance,B2C,Denmark,Singapore
+CUST00189,"Jordan Hall",Manufacturing,B2C,Australia,Madrid
+CUST00190,"Sam Jones",IT,B2C,USA,London
+CUST00191,"Harley Clark",Finance,B2C,Italy,"New York"
+CUST00192,"Peyton Wilson",Retail,B2C,Japan,Paris
+CUST00193,"Alex Brown",Finance,B2C,Japan,Zurich
+CUST00194,"Harley Lopez",Manufacturing,B2C,Australia,Mumbai
+CUST00195,"Jamie Williams",Education,B2B,India,"New York"
+CUST00196,"Taylor Clark",Manufacturing,B2B,Japan,Singapore
+CUST00197,"Morgan Miller",Education,B2C,USA,Copenhagen
+CUST00198,"Riley Rodriguez",Telecom,B2C,Spain,Mumbai
+CUST00199,"Alex Anderson",Telecom,B2B,Germany,"Sao Paulo"
+CUST00200,"Casey Jones",Education,B2C,Germany,Mumbai
+CUST00201,"Harley Williams",IT,B2B,France,Mumbai
+CUST00202,"Alex Davis",Finance,B2B,UK,Amsterdam
+CUST00203,"Harley Garcia",Retail,B2B,Denmark,Sydney
+CUST00204,"Corey Clark",Retail,B2C,Australia,Madrid
+CUST00205,"Corey Brown",Healthcare,B2C,France,Tokyo
+CUST00206,"Taylor Garcia",Education,B2B,UK,Madrid
+CUST00207,"Taylor Hall",Retail,B2B,India,Paris
+CUST00208,"Avery Williams",IT,B2B,Italy,Seoul
+CUST00209,"Taylor Smith",Education,B2B,Italy,Copenhagen
+CUST00210,"Alex Lopez",IT,B2B,Denmark,Madrid
+CUST00211,"Avery Brown",Retail,B2C,Japan,Toronto
+CUST00212,"Jordan Brown",Retail,B2B,USA,London
+CUST00213,"Harley Davis",Healthcare,B2C,France,London
+CUST00214,"Jamie Anderson",Retail,B2B,France,Singapore
+CUST00215,"Sam Anderson",Education,B2C,Australia,Sydney
+CUST00216,"Taylor Wilson",Telecom,B2C,Australia,Sydney
+CUST00217,"Skyler Jones",Education,B2C,Italy,Sydney
+CUST00218,"Kris Lopez",Education,B2C,Italy,Seoul
+CUST00219,"Taylor Smith",Healthcare,B2C,Spain,Copenhagen
+CUST00220,"Taylor Brown",Healthcare,B2C,Spain,Amsterdam
+CUST00221,"Kris Anderson",Retail,B2B,Japan,Seoul
+CUST00222,"Dana Hall",Manufacturing,B2C,Spain,Amsterdam
+CUST00223,"Jordan Johnson",Manufacturing,B2B,USA,"Sao Paulo"
+CUST00224,"Kris Lopez",Healthcare,B2C,USA,"New York"
+CUST00225,"Harley Hall",Retail,B2C,France,Tokyo
+CUST00226,"Jamie Johnson",Manufacturing,B2B,Germany,Seoul
+CUST00227,"Alex Garcia",Retail,B2C,USA,Seoul
+CUST00228,"Alex Williams",Retail,B2B,UK,"New York"
+CUST00229,"Kris Wilson",Retail,B2B,Italy,Madrid
+CUST00230,"Riley Lopez",Finance,B2B,Australia,Zurich
+CUST00231,"Peyton Davis",Education,B2B,Spain,Madrid
+CUST00232,"Dana Smith",Retail,B2C,France,Mumbai
+CUST00233,"Riley Anderson",Finance,B2C,Denmark,Toronto
+CUST00234,"Riley Williams",Healthcare,B2B,Australia,Singapore
+CUST00235,"Jamie Brown",Manufacturing,B2C,UK,Madrid
+CUST00236,"Kris Williams",Education,B2C,Spain,Tokyo
+CUST00237,"Casey Jones",Telecom,B2B,UK,Zurich
+CUST00238,"Dana Young",Manufacturing,B2C,Italy,London
+CUST00239,"Jordan Smith",Education,B2B,Italy,"Sao Paulo"
+CUST00240,"Skyler Wilson",Telecom,B2B,Japan,Paris
+CUST00241,"Skyler Brown",Manufacturing,B2C,France,"Sao Paulo"
+CUST00242,"Sam Jones",Education,B2C,Australia,Madrid
+CUST00243,"Dana Davis",Manufacturing,B2C,India,Singapore
+CUST00244,"Kris Rodriguez",Manufacturing,B2B,India,Zurich
+CUST00245,"Dana Smith",Telecom,B2B,Australia,Paris
+CUST00246,"Taylor Jones",Manufacturing,B2C,Denmark,London
+CUST00247,"Riley Williams",Manufacturing,B2C,France,Berlin
+CUST00248,"Riley Brown",Telecom,B2C,UK,Toronto
+CUST00249,"Sam Young",Healthcare,B2C,Denmark,Paris
+CUST00250,"Avery Rodriguez",Retail,B2B,Germany,Seoul
+CUST00251,"Morgan Anderson",IT,B2C,Australia,London
+CUST00252,"Avery Rodriguez",Finance,B2B,UK,Seoul
+CUST00253,"Avery Smith",IT,B2B,India,Mumbai
+CUST00254,"Riley Hall",IT,B2C,USA,Zurich
+CUST00255,"Peyton Miller",Education,B2C,Japan,Mumbai
+CUST00256,"Dana Rodriguez",Retail,B2C,India,Singapore
+CUST00257,"Avery Garcia",Education,B2B,France,Paris
+CUST00258,"Jamie Young",Retail,B2C,Italy,Madrid
+CUST00259,"Skyler Rodriguez",Telecom,B2C,USA,Singapore
+CUST00260,"Jamie Davis",Telecom,B2B,Japan,Tokyo
+CUST00261,"Casey Williams",Retail,B2C,Japan,Madrid
+CUST00262,"Alex Miller",Manufacturing,B2B,Germany,Berlin
+CUST00263,"Skyler Brown",Healthcare,B2C,Germany,"New York"
+CUST00264,"Alex Young",Manufacturing,B2B,Spain,Tokyo
+CUST00265,"Avery Hall",Healthcare,B2C,India,"New York"
+CUST00266,"Casey Smith",Education,B2C,India,Seoul
+CUST00267,"Avery Garcia",Healthcare,B2B,India,"Sao Paulo"
+CUST00268,"Corey Miller",Education,B2B,Spain,London
+CUST00269,"Avery Wilson",Telecom,B2C,Denmark,Sydney
+CUST00270,"Morgan Williams",IT,B2B,Japan,Mumbai
+CUST00271,"Taylor Brown",Telecom,B2B,USA,Singapore
+CUST00272,"Sam Brown",Telecom,B2B,France,Tokyo
+CUST00273,"Casey Rodriguez",IT,B2B,Japan,Tokyo
+CUST00274,"Harley Hall",Healthcare,B2C,Germany,London
+CUST00275,"Kris Clark",Healthcare,B2C,UK,Amsterdam
+CUST00276,"Alex Hall",Education,B2B,Italy,London
+CUST00277,"Morgan Wilson",Manufacturing,B2B,Spain,Toronto
+CUST00278,"Harley Hall",Education,B2B,Australia,"Sao Paulo"
+CUST00279,"Riley Miller",Manufacturing,B2B,UK,Berlin
+CUST00280,"Kris Lopez",Telecom,B2C,France,Toronto
+CUST00281,"Harley Williams",IT,B2C,India,Copenhagen
+CUST00282,"Jordan Brown",Telecom,B2B,Germany,"Sao Paulo"
+CUST00283,"Skyler Miller",Retail,B2B,Germany,Madrid
+CUST00284,"Avery Clark",Healthcare,B2B,Germany,Amsterdam
+CUST00285,"Peyton Miller",Manufacturing,B2C,India,Amsterdam
+CUST00286,"Kris Wilson",Education,B2B,Australia,Amsterdam
+CUST00287,"Alex Clark",IT,B2C,Spain,Berlin
+CUST00288,"Peyton Miller",Manufacturing,B2B,UK,Toronto
+CUST00289,"Skyler Wilson",Education,B2C,India,Singapore
+CUST00290,"Jordan Wilson",Healthcare,B2B,France,"New York"
+CUST00291,"Morgan Lopez",Telecom,B2C,Spain,Zurich
+CUST00292,"Avery Young",Healthcare,B2B,France,Berlin
+CUST00293,"Dana Rodriguez",Finance,B2B,Spain,"Sao Paulo"
+CUST00294,"Casey Williams",Retail,B2B,Australia,Madrid
+CUST00295,"Dana Smith",Finance,B2C,Italy,Sydney
+CUST00296,"Taylor Smith",IT,B2B,France,Zurich
+CUST00297,"Morgan Wilson",Manufacturing,B2C,India,London
+CUST00298,"Morgan Smith",IT,B2C,Spain,Sydney
+CUST00299,"Corey Garcia",Telecom,B2B,Germany,Copenhagen
+CUST00300,"Alex Miller",Education,B2B,Japan,"Sao Paulo"
+CUST00301,"Kris Wilson",Healthcare,B2B,Germany,"Sao Paulo"
+CUST00302,"Morgan Hall",Finance,B2C,Denmark,Paris
+CUST00303,"Jordan Miller",Finance,B2B,Italy,Paris
+CUST00304,"Peyton Williams",Telecom,B2C,Italy,"New York"
+CUST00305,"Kris Hall",Finance,B2C,Germany,Tokyo
+CUST00306,"Harley Lopez",Telecom,B2B,UK,Sydney
+CUST00307,"Jamie Smith",IT,B2B,Australia,Amsterdam
+CUST00308,"Alex Williams",Healthcare,B2B,France,Singapore
+CUST00309,"Skyler Clark",Manufacturing,B2B,India,Singapore
+CUST00310,"Kris Williams",Education,B2B,Italy,Toronto
+CUST00311,"Avery Johnson",Manufacturing,B2B,Germany,Paris
+CUST00312,"Harley Rodriguez",IT,B2C,Germany,Tokyo
+CUST00313,"Harley Miller",Education,B2C,Australia,"Sao Paulo"
+CUST00314,"Taylor Miller",Finance,B2C,Australia,Seoul
+CUST00315,"Peyton Anderson",Retail,B2B,USA,Paris
+CUST00316,"Riley Wilson",IT,B2C,USA,Mumbai
+CUST00317,"Taylor Miller",IT,B2C,UK,Berlin
+CUST00318,"Casey Miller",Healthcare,B2C,UK,Toronto
+CUST00319,"Jordan Williams",Manufacturing,B2C,Denmark,Tokyo
+CUST00320,"Peyton Davis",IT,B2C,UK,Madrid
+CUST00321,"Avery Anderson",IT,B2B,Spain,Paris
+CUST00322,"Dana Anderson",Finance,B2B,Australia,Tokyo
+CUST00323,"Jamie Williams",Finance,B2C,India,Madrid
+CUST00324,"Peyton Rodriguez",Education,B2C,Spain,Copenhagen
+CUST00325,"Peyton Young",Telecom,B2C,France,Copenhagen
+CUST00326,"Kris Wilson",Telecom,B2B,Germany,Toronto
+CUST00327,"Avery Miller",Retail,B2B,UK,London
+CUST00328,"Morgan Anderson",Telecom,B2C,Germany,"New York"
+CUST00329,"Skyler Lopez",Healthcare,B2B,Italy,Mumbai
+CUST00330,"Jordan Davis",Retail,B2B,Denmark,Mumbai
+CUST00331,"Casey Clark",Education,B2C,Italy,Paris
+CUST00332,"Peyton Jones",Finance,B2B,Denmark,Amsterdam
+CUST00333,"Jordan Williams",Telecom,B2B,USA,Mumbai
+CUST00334,"Peyton Smith",Manufacturing,B2C,Germany,Paris
+CUST00335,"Peyton Wilson",Finance,B2B,Denmark,Toronto
+CUST00336,"Riley Lopez",Healthcare,B2B,Japan,Mumbai
+CUST00337,"Avery Wilson",Finance,B2C,Spain,Mumbai
+CUST00338,"Alex Williams",Healthcare,B2B,Denmark,Mumbai
+CUST00339,"Skyler Miller",Healthcare,B2B,Denmark,Berlin
+CUST00340,"Kris Hall",Healthcare,B2C,Spain,Paris
+CUST00341,"Skyler Brown",Education,B2C,Germany,Amsterdam
+CUST00342,"Sam Wilson",Healthcare,B2C,Germany,Sydney
+CUST00343,"Taylor Young",Healthcare,B2B,Spain,Madrid
+CUST00344,"Dana Williams",Manufacturing,B2C,Italy,Sydney
+CUST00345,"Jamie Clark",Retail,B2B,Japan,Sydney
+CUST00346,"Taylor Brown",IT,B2C,India,Sydney
+CUST00347,"Jamie Miller",Retail,B2B,France,Toronto
+CUST00348,"Jordan Anderson",Healthcare,B2C,Japan,Sydney
+CUST00349,"Kris Johnson",Manufacturing,B2C,Germany,Copenhagen
+CUST00350,"Harley Clark",Finance,B2C,India,Copenhagen
+CUST00351,"Sam Anderson",Manufacturing,B2C,USA,Zurich
+CUST00352,"Peyton Young",Healthcare,B2B,UK,"New York"
+CUST00353,"Jamie Garcia",Manufacturing,B2C,Denmark,Seoul
+CUST00354,"Alex Jones",Telecom,B2C,Spain,Tokyo
+CUST00355,"Morgan Brown",Manufacturing,B2B,Spain,Copenhagen
+CUST00356,"Peyton Johnson",Healthcare,B2C,Denmark,Singapore
+CUST00357,"Jamie Jones",Education,B2B,UK,Tokyo
+CUST00358,"Avery Johnson",Telecom,B2C,France,Mumbai
+CUST00359,"Peyton Smith",Manufacturing,B2C,UK,"Sao Paulo"
+CUST00360,"Alex Davis",IT,B2C,India,Zurich
+CUST00361,"Dana Clark",IT,B2B,UK,"New York"
+CUST00362,"Riley Williams",Manufacturing,B2C,India,Copenhagen
+CUST00363,"Kris Davis",Education,B2C,UK,Madrid
+CUST00364,"Dana Young",Finance,B2C,France,Copenhagen
+CUST00365,"Riley Miller",Healthcare,B2B,France,Madrid
+CUST00366,"Corey Davis",IT,B2B,Germany,Seoul
+CUST00367,"Taylor Lopez",Finance,B2C,Denmark,"New York"
+CUST00368,"Dana Hall",Manufacturing,B2B,France,"New York"
+CUST00369,"Harley Wilson",Finance,B2C,India,Seoul
+CUST00370,"Sam Hall",Telecom,B2C,France,Singapore
+CUST00371,"Sam Brown",Retail,B2C,Germany,Tokyo
+CUST00372,"Jordan Garcia",IT,B2C,Spain,London
+CUST00373,"Taylor Hall",Manufacturing,B2C,India,Paris
+CUST00374,"Harley Smith",Healthcare,B2C,Germany,Berlin
+CUST00375,"Casey Smith",Education,B2C,Italy,Sydney
+CUST00376,"Jamie Jones",Telecom,B2B,Italy,Zurich
+CUST00377,"Taylor Johnson",Manufacturing,B2B,USA,Amsterdam
+CUST00378,"Jamie Williams",Healthcare,B2B,UK,London
+CUST00379,"Kris Davis",Education,B2B,Denmark,Paris
+CUST00380,"Jordan Clark",Education,B2B,Australia,Berlin
+CUST00381,"Taylor Rodriguez",Manufacturing,B2B,Japan,"Sao Paulo"
+CUST00382,"Kris Johnson",Telecom,B2B,Germany,Copenhagen
+CUST00383,"Jamie Wilson",Finance,B2C,Spain,London
+CUST00384,"Skyler Young",Finance,B2C,Japan,London
+CUST00385,"Dana Clark",Education,B2C,Spain,Toronto
+CUST00386,"Alex Davis",Finance,B2C,Japan,Seoul
+CUST00387,"Sam Williams",Retail,B2B,Germany,Zurich
+CUST00388,"Skyler Young",Education,B2B,Australia,Amsterdam
+CUST00389,"Riley Williams",Education,B2C,Japan,Zurich
+CUST00390,"Alex Johnson",Healthcare,B2C,Germany,Tokyo
+CUST00391,"Jamie Brown",Finance,B2B,France,Sydney
+CUST00392,"Morgan Davis",Telecom,B2C,Australia,Singapore
+CUST00393,"Peyton Rodriguez",Education,B2C,India,Madrid
+CUST00394,"Peyton Young",Telecom,B2C,Spain,Paris
+CUST00395,"Peyton Rodriguez",Retail,B2C,Italy,Tokyo
+CUST00396,"Casey Anderson",Healthcare,B2B,UK,Singapore
+CUST00397,"Casey Jones",Manufacturing,B2C,Italy,Toronto
+CUST00398,"Morgan Johnson",Telecom,B2C,Australia,Tokyo
+CUST00399,"Alex Davis",Education,B2B,India,Mumbai
+CUST00400,"Skyler Rodriguez",Retail,B2B,Spain,"New York"
+CUST00401,"Harley Garcia",IT,B2C,India,Paris
+CUST00402,"Jordan Smith",Retail,B2B,Japan,Singapore
+CUST00403,"Jamie Smith",Retail,B2C,Spain,Singapore
+CUST00404,"Riley Johnson",Healthcare,B2C,Japan,Mumbai
+CUST00405,"Casey Lopez",Manufacturing,B2B,Germany,Sydney
+CUST00406,"Sam Anderson",IT,B2C,Australia,Copenhagen
+CUST00407,"Skyler Garcia",Finance,B2C,Germany,"New York"
+CUST00408,"Morgan Johnson",Finance,B2C,USA,"New York"
+CUST00409,"Alex Brown",Telecom,B2C,India,Seoul
+CUST00410,"Jordan Anderson",Retail,B2B,Japan,Paris
+CUST00411,"Casey Johnson",Healthcare,B2B,France,"New York"
+CUST00412,"Dana Lopez",Healthcare,B2C,Germany,Seoul
+CUST00413,"Taylor Jones",Finance,B2B,USA,Copenhagen
+CUST00414,"Avery Davis",Telecom,B2C,Denmark,Amsterdam
+CUST00415,"Dana Garcia",Telecom,B2C,Italy,Zurich
+CUST00416,"Kris Anderson",Telecom,B2C,Spain,Paris
+CUST00417,"Casey Johnson",IT,B2C,USA,Berlin
+CUST00418,"Sam Rodriguez",Manufacturing,B2C,Australia,Tokyo
+CUST00419,"Riley Williams",IT,B2B,Germany,Seoul
+CUST00420,"Jamie Young",Education,B2C,Australia,Madrid
+CUST00421,"Riley Miller",Education,B2B,Italy,Mumbai
+CUST00422,"Jordan Garcia",Manufacturing,B2B,France,Copenhagen
+CUST00423,"Alex Jones",Finance,B2C,India,Sydney
+CUST00424,"Dana Garcia",Manufacturing,B2C,India,Singapore
+CUST00425,"Casey Brown",Healthcare,B2C,Australia,Madrid
+CUST00426,"Harley Jones",Education,B2C,Japan,London
+CUST00427,"Skyler Smith",Retail,B2C,France,Mumbai
+CUST00428,"Jordan Hall",Retail,B2B,India,Zurich
+CUST00429,"Peyton Anderson",Finance,B2C,France,Amsterdam
+CUST00430,"Taylor Johnson",Healthcare,B2C,USA,Copenhagen
+CUST00431,"Sam Miller",IT,B2B,France,Amsterdam
+CUST00432,"Avery Rodriguez",Healthcare,B2B,UK,Copenhagen
+CUST00433,"Riley Hall",Retail,B2C,Italy,Madrid
+CUST00434,"Skyler Brown",Retail,B2B,India,Berlin
+CUST00435,"Corey Smith",Education,B2C,France,Madrid
+CUST00436,"Harley Davis",Healthcare,B2B,Australia,"Sao Paulo"
+CUST00437,"Harley Rodriguez",Healthcare,B2B,Denmark,Copenhagen
+CUST00438,"Riley Rodriguez",Retail,B2C,UK,Copenhagen
+CUST00439,"Sam Lopez",IT,B2B,UK,Seoul
+CUST00440,"Kris Garcia",Finance,B2B,Japan,Berlin
+CUST00441,"Skyler Young",Telecom,B2B,France,Sydney
+CUST00442,"Morgan Garcia",Finance,B2B,Japan,Toronto
+CUST00443,"Casey Johnson",Healthcare,B2B,Japan,Sydney
+CUST00444,"Riley Young",Finance,B2B,Denmark,Berlin
+CUST00445,"Harley Clark",Retail,B2C,USA,Zurich
+CUST00446,"Alex Rodriguez",Retail,B2C,France,London
+CUST00447,"Skyler Young",Healthcare,B2B,Germany,Toronto
+CUST00448,"Corey Hall",Healthcare,B2C,India,Seoul
+CUST00449,"Skyler Anderson",Telecom,B2C,Japan,Paris
+CUST00450,"Skyler Williams",Telecom,B2C,Italy,"New York"
+CUST00451,"Taylor Hall",Education,B2B,Spain,Seoul
+CUST00452,"Dana Williams",Healthcare,B2C,Italy,Madrid
+CUST00453,"Jordan Brown",IT,B2B,Denmark,Madrid
+CUST00454,"Avery Brown",Finance,B2C,Denmark,Copenhagen
+CUST00455,"Jordan Smith",Healthcare,B2B,Australia,London
+CUST00456,"Riley Johnson",Manufacturing,B2B,USA,Sydney
+CUST00457,"Sam Davis",Education,B2C,India,Madrid
+CUST00458,"Morgan Lopez",Manufacturing,B2C,Japan,Berlin
+CUST00459,"Sam Williams",Retail,B2B,Italy,Madrid
+CUST00460,"Harley Wilson",Telecom,B2C,Spain,Zurich
+CUST00461,"Casey Miller",Finance,B2C,Denmark,London
+CUST00462,"Kris Clark",Healthcare,B2C,Denmark,Amsterdam
+CUST00463,"Kris Hall",Manufacturing,B2B,USA,Amsterdam
+CUST00464,"Taylor Johnson",Finance,B2B,Spain,Seoul
+CUST00465,"Riley Rodriguez",Retail,B2C,Spain,Paris
+CUST00466,"Riley Rodriguez",Telecom,B2C,USA,Sydney
+CUST00467,"Jamie Lopez",IT,B2C,Denmark,"Sao Paulo"
+CUST00468,"Casey Rodriguez",Education,B2B,India,Singapore
+CUST00469,"Dana Young",Finance,B2B,France,Berlin
+CUST00470,"Harley Smith",Finance,B2C,France,Zurich
+CUST00471,"Avery Clark",IT,B2C,USA,Seoul
+CUST00472,"Skyler Wilson",Finance,B2C,Spain,Amsterdam
+CUST00473,"Corey Hall",Retail,B2C,Japan,Berlin
+CUST00474,"Riley Johnson",Retail,B2C,USA,London
+CUST00475,"Riley Williams",IT,B2C,India,Berlin
+CUST00476,"Jordan Wilson",Education,B2B,USA,Mumbai
+CUST00477,"Skyler Wilson",Healthcare,B2C,UK,Berlin
+CUST00478,"Avery Johnson",Manufacturing,B2B,Italy,Toronto
+CUST00479,"Kris Johnson",Healthcare,B2C,Spain,"New York"
+CUST00480,"Skyler Hall",Finance,B2C,Australia,Amsterdam
+CUST00481,"Taylor Hall",Manufacturing,B2B,Australia,"New York"
+CUST00482,"Casey Lopez",IT,B2B,Spain,Mumbai
+CUST00483,"Corey Young",IT,B2B,India,London
+CUST00484,"Jamie Young",Education,B2B,UK,"Sao Paulo"
+CUST00485,"Riley Jones",Manufacturing,B2C,UK,Zurich
+CUST00486,"Riley Anderson",Retail,B2B,Denmark,"New York"
+CUST00487,"Dana Wilson",Manufacturing,B2C,Italy,Tokyo
+CUST00488,"Skyler Garcia",Finance,B2B,France,Seoul
+CUST00489,"Alex Williams",Retail,B2C,Germany,Sydney
+CUST00490,"Casey Davis",Telecom,B2C,India,London
+CUST00491,"Jordan Wilson",Telecom,B2C,Germany,Paris
+CUST00492,"Skyler Anderson",Telecom,B2C,Germany,Copenhagen
+CUST00493,"Peyton Davis",IT,B2C,Spain,Zurich
+CUST00494,"Alex Davis",Manufacturing,B2C,Australia,Toronto
+CUST00495,"Kris Young",Telecom,B2B,Australia,Singapore
+CUST00496,"Jamie Clark",Healthcare,B2C,France,"New York"
+CUST00497,"Morgan Smith",Education,B2B,Spain,Seoul
+CUST00498,"Peyton Garcia",Healthcare,B2B,Germany,Singapore
+CUST00499,"Kris Jones",Telecom,B2C,Japan,Toronto
+CUST00500,"Kris Miller",Education,B2B,Australia,Tokyo
